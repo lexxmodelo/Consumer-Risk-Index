@@ -1,5 +1,7 @@
 # Consumer Risk Index
 
+> **Case study:** the full write-up, with screenshots, is at [alexxmodelo.dev/projects/consumer-risk-index](https://alexxmodelo.dev/projects/consumer-risk-index).
+
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white)
